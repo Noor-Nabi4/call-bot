@@ -155,6 +155,8 @@ class AsyncJobWorker:
         session: Session = self._session_factory()
         try:
             from callbot_platform.billing.renewal_jobs import (
+import utils.transport
+import utils.session
                 enqueue_subscription_renewal,
             )
 

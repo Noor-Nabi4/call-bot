@@ -238,6 +238,8 @@ def main() -> None:
 
     from callbot_platform.config import get_settings as gs
 
+import utils.transport
+import utils.session
     cfg = gs()
     require_production_settings(cfg)
     uvicorn.run(
